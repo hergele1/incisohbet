@@ -1,0 +1,12 @@
+*.log
+*.tmp
+*.blf
+*.ini
+*.dat
+AppData/
+Desktop/
+Documents/
+Downloads/
+Pictures/
+Music/
+Videos/
